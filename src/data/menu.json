@@ -1,0 +1,123 @@
+{
+  "restaurant": "Harmony Kitchen",
+  "city": "Bonn",
+  "currency": "\u20ac",
+  "sections": [
+    {
+      "name": "Starters",
+      "items": [
+        {
+          "name": "Classic Hummus",
+          "desc": "olive oil, paprika, warm pita",
+          "price": 6.0,
+          "tags": [
+            "vegan",
+            "gf"
+          ]
+        },
+        {
+          "name": "Smoky Mutabbal",
+          "desc": "eggplant, tahini, lemon",
+          "price": 6.5,
+          "tags": [
+            "vegan",
+            "gf"
+          ]
+        },
+        {
+          "name": "Falafel Plate",
+          "desc": "tahini dip, pickles",
+          "price": 7.0,
+          "tags": [
+            "vegan"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Mains",
+      "items": [
+        {
+          "name": "Chicken Shawarma",
+          "desc": "garlic sauce, fries, salad",
+          "price": 12.0,
+          "tags": [
+            "halal"
+          ]
+        },
+        {
+          "name": "Beef Shawarma",
+          "desc": "tahini, parsley, onions",
+          "price": 13.5,
+          "tags": [
+            "halal"
+          ]
+        },
+        {
+          "name": "Vegan Bowl",
+          "desc": "hummus, falafel, tabbouleh",
+          "price": 11.0,
+          "tags": [
+            "vegan",
+            "gf"
+          ]
+        },
+        {
+          "name": "Grilled Halloumi",
+          "desc": "mint, olive oil",
+          "price": 9.0,
+          "tags": [
+            "dairy",
+            "vegetarian"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Desserts",
+      "items": [
+        {
+          "name": "Knafeh",
+          "desc": "cheese pastry, sugar syrup",
+          "price": 5.0,
+          "tags": [
+            "dairy"
+          ]
+        },
+        {
+          "name": "Baklava",
+          "desc": "pistachio layers",
+          "price": 4.5,
+          "tags": [
+            "nuts"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Drinks",
+      "items": [
+        {
+          "name": "Mint Tea",
+          "desc": "fresh mint",
+          "price": 3.0,
+          "tags": []
+        },
+        {
+          "name": "Ayran",
+          "desc": "salted yogurt drink",
+          "price": 2.5,
+          "tags": [
+            "dairy"
+          ]
+        },
+        {
+          "name": "Still Water 0.5L",
+          "desc": "",
+          "price": 2.0,
+          "tags": []
+        }
+      ]
+    }
+  ]
+}
